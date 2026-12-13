@@ -1,0 +1,5 @@
+# Built app: run WhooshHUD/build.sh
+WhooshHUD/WhooshHUD.app/
+*.app/
+.DS_Store
+dist/
